@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CINE — Кінотеатр</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/script.js" defer></script>
+</head>
+<body>
+  <header class="top"><div class="wrap nav"><a class="brand" href="#top"><span class="logo">▸</span> CINE<span class="accent">.</span></a><nav><a href="#schedule">Сеанси</a><a href="#booking-section">Квитки</a><a href="#snacks">Кінобар</a></nav><span class="live"><i></i> Онлайн-бронювання</span></div></header>
+  <main class="wrap" id="top">
+    <div class="hero"><div class="hero-copy"><span class="eyebrow">● ВЕЛИКИЙ ЕКРАН. ВЕЛИКІ ЕМОЦІЇ.</span><h1>Твій вечір.<br><em>Твоє кіно.</em></h1><p>Обирай фільм, найкращі місця та улюблені смаколики — усе в одному замовленні.</p><a class="primary-link" href="#schedule">Обрати сеанс <span>↗</span></a></div><div class="hero-art" aria-hidden="true"><div class="planet"></div><div class="orbit orbit1"></div><div class="orbit orbit2"></div><div class="art-caption">THE BIG SCREEN <span> / 01</span></div></div></div>
+    <div class="section-heading" id="schedule"><div><span class="eyebrow">01 / АФІША</span><h2>Сеанси</h2></div><button id="refreshSessions" class="secondary" type="button">↻ Оновити</button></div>
+    <div id="sessions" class="sessions">Завантаження…</div>
+    <div class="grid">
+      <section class="panel booking-panel" id="booking-section"><div class="panel-head"><div><span class="eyebrow">02 / КВИТКИ</span><h2>Обери своє місце</h2></div><span class="panel-icon">▦</span></div>
+        <form id="booking"><label>Сеанс<select id="session" required></select></label><div class="hall-top"><span id="hallName">Оберіть сеанс</span><button id="showSeats" type="button" class="secondary small">↻ Оновити місця</button></div><div class="screen">ЕКРАН</div><div id="seats" class="seats" aria-label="Місця в залі"></div><div class="legend"><span><i></i> Вільне</span><span><i class="picked"></i> Обране</span><span><i class="taken"></i> Зайняте</span></div><div class="fields"><label>Ряд<input id="row" type="number" min="1" step="1" value="1" required></label><label>Місце<input id="seat" type="number" min="1" step="1" value="1" required></label></div><button class="primary full" type="submit">Забронювати квиток <span>→</span></button></form>
+      </section>
+      <section class="panel order-panel" id="order-section"><div class="panel-head"><div><span class="eyebrow">ТВІЙ КВИТОК</span><h2>Замовлення</h2></div><span class="panel-icon">▤</span></div><div id="order" class="order-lines">Завантаження…</div><div class="total"><span>Загальна сума</span><strong id="total">0 грн</strong></div><button id="checkout" type="button" class="primary full" disabled>Оформити замовлення <span>→</span></button><p id="status" role="status" aria-live="polite"></p><p class="order-note">Після оформлення кошик очиститься, а квитки залишаться заброньованими.</p></section>
+      <section class="panel food-panel" id="snacks"><div class="panel-head"><div><span class="eyebrow">03 / КІНОБАР</span><h2>Смакуй кіно</h2></div><span class="panel-icon">✳</span></div><div id="food" class="food-grid">Завантаження…</div><form id="foodForm"><div class="fields food-fields"><label>Товар<select id="item" required></select></label><label>Кількість<input id="quantity" type="number" min="1" step="1" value="1" required></label></div><button class="primary full" type="submit">Додати до замовлення <span>+</span></button></form></section>
+    </div>
+    <details class="panel debug"><summary>Обмін даними із сервером <span>HTTP / JSON</span></summary><p class="muted">Останній запит та відповідь сервера — для демонстрації роботи клієнта і сервера.</p><div class="fields"><div><h3>Запит POST /api/command</h3><pre id="request">—</pre></div><div><h3>Відповідь сервера</h3><pre id="response">—</pre></div></div></details>
+    <footer><span>CINE. / Кінотеатр</span><span>HTML · CSS · JavaScript · Python</span></footer>
+  </main>
+</body>
+</html>

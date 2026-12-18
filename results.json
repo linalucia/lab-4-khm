@@ -1,0 +1,139 @@
+{
+    "results": [
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "list_food",
+            "success": true,
+            "message": "1. Попкорн великий - 100 грн\n2. Попкорн малий - 70 грн\n3. Кола - 50 грн\n4. Начос - 120 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nЗАГАЛЬНА СУМА: 0 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "book_ticket",
+            "success": true,
+            "message": "Квиток: Аватар 2, час: 18:00, ряд 5, місце 6, 180 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O X O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Аватар 2, час: 18:00, ряд 5, місце 6, 180 грн\nЗАГАЛЬНА СУМА: 180 грн"
+        },
+        {
+            "action": "add_food",
+            "success": true,
+            "message": "Додано: Попкорн великий x3"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Аватар 2, час: 18:00, ряд 5, місце 6, 180 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 480 грн"
+        },
+        {
+            "action": "checkout",
+            "success": true,
+            "message": "Замовлення оформлено! Сума: 480 грн.",
+            "completed_order": {
+                "id": "bfdf03a325d9",
+                "created_at": "2026-11-27T13:21:59+02:00",
+                "tickets": [
+                    {
+                        "session": 1,
+                        "movie": "Аватар 2",
+                        "time": "18:00",
+                        "hall": "Зал №1",
+                        "row": 5,
+                        "seat": 6,
+                        "price": 180
+                    }
+                ],
+                "food": [
+                    {
+                        "name": "Попкорн великий",
+                        "quantity": 3,
+                        "price": 100,
+                        "subtotal": 300
+                    }
+                ],
+                "order": "ЗАМОВЛЕННЯ:\nКвиток: Аватар 2, час: 18:00, ряд 5, місце 6, 180 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 480 грн",
+                "total_price": 480
+            },
+            "current_order": "ЗАМОВЛЕННЯ:\nЗАГАЛЬНА СУМА: 0 грн"
+        }
+    ],
+    "order": "ЗАМОВЛЕННЯ:\nЗАГАЛЬНА СУМА: 0 грн",
+    "total_price": 0,
+    "completed_orders": [
+        {
+            "id": "bfdf03a325d9",
+            "created_at": "2026-11-27T13:21:59+02:00",
+            "tickets": [
+                {
+                    "session": 1,
+                    "movie": "Аватар 2",
+                    "time": "18:00",
+                    "hall": "Зал №1",
+                    "row": 5,
+                    "seat": 6,
+                    "price": 180
+                }
+            ],
+            "food": [
+                {
+                    "name": "Попкорн великий",
+                    "quantity": 3,
+                    "price": 100,
+                    "subtotal": 300
+                }
+            ],
+            "order": "ЗАМОВЛЕННЯ:\nКвиток: Аватар 2, час: 18:00, ряд 5, місце 6, 180 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 480 грн",
+            "total_price": 480
+        }
+    ]
+}

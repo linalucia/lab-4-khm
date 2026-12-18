@@ -1,0 +1,21 @@
+{
+  "movies": [
+    {"title": "Аватар 2", "duration": 192, "genre": "Фантастика"},
+    {"title": "Інтерстеллар", "duration": 169, "genre": "Фантастика"}
+  ],
+  "halls": [
+    {"name": "Зал №1", "type": "standard", "rows": 6, "seats_per_row": 8},
+    {"name": "VIP-зал", "type": "vip", "rows": 2, "seats_per_row": 3}
+  ],
+  "sessions": [
+    {"movie": 0, "hall": 0, "time": "18:00", "price": 180},
+    {"movie": 1, "hall": 1, "time": "20:30", "price": 250},
+    {"movie": 0, "hall": 0, "time": "22:00", "price": 180}
+  ],
+  "food": [
+    {"name": "Попкорн великий", "price": 100},
+    {"name": "Попкорн малий", "price": 70},
+    {"name": "Кола", "price": 50},
+    {"name": "Начос", "price": 120}
+  ]
+}

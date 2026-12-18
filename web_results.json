@@ -1,0 +1,241 @@
+{
+    "results": [
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "list_food",
+            "success": true,
+            "message": "1. Попкорн великий - 100 грн\n2. Попкорн малий - 70 грн\n3. Кола - 50 грн\n4. Начос - 120 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nЗАГАЛЬНА СУМА: 0 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O O O\nРяд 2: O O O"
+        },
+        {
+            "action": "add_food",
+            "success": true,
+            "message": "Додано: Попкорн великий x3"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 300 грн"
+        },
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 300 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 300 грн"
+        },
+        {
+            "action": "book_ticket",
+            "success": true,
+            "message": "Квиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 550 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 550 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 550 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nЗАГАЛЬНА СУМА: 550 грн"
+        },
+        {
+            "action": "add_food",
+            "success": true,
+            "message": "Додано: Начос x4"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн"
+        },
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "list_food",
+            "success": true,
+            "message": "1. Попкорн великий - 100 грн\n2. Попкорн малий - 70 грн\n3. Кола - 50 грн\n4. Начос - 120 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн"
+        },
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "list_food",
+            "success": true,
+            "message": "1. Попкорн великий - 100 грн\n2. Попкорн малий - 70 грн\n3. Кола - 50 грн\n4. Начос - 120 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "list_sessions",
+            "success": true,
+            "message": "1. Аватар 2 | 18:00 | Зал №1 | 180 грн\n2. Інтерстеллар | 20:30 | VIP-зал | 250 грн\n3. Аватар 2 | 22:00 | Зал №1 | 180 грн"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: Зал №1 (звичайні крісла)\nO - вільне місце, X - зайняте\nРяд 1: O O O O O O O O\nРяд 2: O O O O O O O O\nРяд 3: O O O O O O O O\nРяд 4: O O O O O O O O\nРяд 5: O O O O O O O O\nРяд 6: O O O O O O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_seats",
+            "success": true,
+            "message": "Зал: VIP-зал (VIP-дивани на 2 особи)\nO - вільне місце, X - зайняте\nРяд 1: O X O\nРяд 2: O O O"
+        },
+        {
+            "action": "show_order",
+            "success": true,
+            "message": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн"
+        }
+    ],
+    "order": "ЗАМОВЛЕННЯ:\nКвиток: Інтерстеллар, час: 20:30, ряд 1, місце 2, 250 грн\nПопкорн великий x3 = 300 грн\nНачос x4 = 480 грн\nЗАГАЛЬНА СУМА: 1030 грн",
+    "total_price": 1030
+}

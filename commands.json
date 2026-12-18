@@ -1,0 +1,8 @@
+[
+  {"action": "list_sessions"},
+  {"action": "show_seats", "session": 2},
+  {"action": "book_ticket", "session": 2, "row": 1, "seat": 2},
+  {"action": "book_ticket", "session": 2, "row": 1, "seat": 2},
+  {"action": "add_food", "item": 1, "quantity": 2},
+  {"action": "show_order"}
+]
